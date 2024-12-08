@@ -1,1 +1,55 @@
-Welcome to the iScreenshots wiki!
+0. ENGINEERING DESIGN WORKSHEET
+
+1. TEAM INFORMATION
+
+2. GATHERING PERTINENT INFORMATION
+
+3. PROBLEM DEFINITION
+   - NEED STATEMENT
+   - 3.1 QUESTION AND ANSWER
+   - 3.2 BASIC SURVEY AND REQUIREMENTS
+   - 3.3 IDENTIFYING CLIENT'S OBJECTIVES
+     - PROBLEM DEFINITION VERSION 1.1
+   - 3.4 IDENTIFY CONSTRAINTS
+     - PROBLEM DEFINITION VERSION 1.2
+   - 3.5 ESTABLISH FUNCTIONS
+     - PROBLEM DEFINITION VERSION 1.3
+
+4. CONCEPT GENERATION
+   - 4.1 ESTABLISHING FUNCTIONS
+   - 4.2 FUNCTION TREE
+   - 4.3 MORPHOLOGICAL CHART
+   - 4.4 GENERATED CONCEPTS
+     - DESIGN 1
+     - DESIGN 2
+     - DESIGN 3
+     - DESIGN 4
+
+5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
+   - PUGH CHART
+   - 5.1 JUSTIFICATIONS FOR SCORE GIVEN
+   - 5.2 SELECTED DESIGN
+   - 5.3 PRODUCT ARCHITECTURE
+   - 5.4 FUNCTION CLUSTERING
+   - 5.5 INTERACTION BETWEEN SUBSYSTEMS
+
+6. VIRTUAL IMPLEMENTATION
+   - 6.1 3D MODELING
+     (Images of each subsystem and entire assembly)
+   - 6.2 CIRCUIT DIAGRAM
+     (Circuit diagram of each subsystem and entire assembly)
+   - 6.3 FLOW CHART
+     (Flow chart of each subsystem and entire assembly)
+   - 6.4 BILLS OF MATERIALS (BOM)
+     (BOM of each subsystem and entire assembly)
+   - 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
+   - 6.6 3D MODEL (.ipt, .iam)
+     Note: Upload a .zip file containing all the above-mentioned files
+
+7. PHYSICAL IMPLEMENTATION
+   - 7.1 SPRINT 1
+     (Images of Sprint 1)
+   - 7.2 SPRINT 2
+     (Images of Sprint 2)
+   - 7.3 SPRINT 3
+     (Images of Sprint 3)
